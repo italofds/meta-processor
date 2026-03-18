@@ -1,0 +1,16 @@
+{
+  "name": "meta-processor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "cd app-principal && npm install && cd ../app-standalone && npm install",
+    "build:standalone": "cd app-standalone && npm run build",
+    "dev:principal": "cd app-principal && npm run dev",
+    "build:final": "npm run build:standalone && cd app-principal && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
