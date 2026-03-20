@@ -1,0 +1,18 @@
+{  
+    "app": {
+    "theme": "Change Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeAuto": "Auto",
+    "footer": "Developed by <a target=\"_blank\" href=\"https://github.com/italofds\">Ítalo Santos</a> &#124; © 2026 &#124; GPL-3.0 License &#124; Hosted by GitHub Pages &#124; Contribute: <a target=\"_blank\" href=\"https://github.com/italofds/meta-processor\">github.com/italofds/meta-processor</a>"
+  },
+  "home": {
+    "title": "Processador de Respostas META PLATFORMS, INC.",
+    "intro1": "Ferramenta de processamento para tratar as respostas da empresa <strong>Meta Platforms, Inc.</strong> acerca de dados dos aplicativos <strong>WhatsApp, Facebook e Instagram</strong> solicitados judicialmente.",
+    "intro2": "Para isso, é necessário que o usuário informe os arquivos do tipo <strong>\".html\"</strong> (normalmente <strong>records.html</strong>) de um <strong>mesmo alvo</strong> a serem processados. Após o processamento, todos os registros respondidos pela empresa constarão em um formato otimizado para análise, com data e hora convertidos pro fuso horário selecionado, além de constar também informações dos provedores de conexão dos respectivos endereços IP.",
+    "alert1": "<strong>Observações de Segurança:</strong> Todo o processamento primário é feito localmente no seu navegador. Nenhum dado sensível é enviado para servidores externos. Apenas as consultas de endereços IP e visualização do mapa dependem de acesso à Internet. Se ainda restar dúvidas quanto a segurança dos dados, <strong>experimente processar os arquivos com a Internet desconectada</strong>. Para saber mais informações, leias as <a href='https://github.com/italofds' target='_blank' class='alert-link'>Diretrizes Básicas</a>.", 
+    "orDivider": "OU",
+    "processButton": "Processar",
+    "processingAlert": "Processando arquivos: {progress}%"
+  }
+}
